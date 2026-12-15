@@ -6,9 +6,9 @@ var SETTINGS = {
   // Paste the Access Key they email you between the quotes.
   // Until you do, the forms still work: they open the visitor's email app,
   // with their details already filled in, addressed to the email below.
-  formAccessKey: "YOUR_ACCESS_KEY_HERE",
+  formAccessKey: "718bf06c-51d7-49e8-b8b4-5f28cd290c2c",
 
-  email: "julian@carconvertersau.com",
+  email: "design@corsagroup.com.au",
   whatsappNumber: "61418844999"   // international format, no + or spaces
 };
 /* ===================================================================== */
